@@ -1,0 +1,11 @@
+question,answer,category
+What is Python?,Python is a programming language used for software development and data science.,Python
+What is GenAI?,Generative AI creates new content such as text images and code.,GenAI
+What is Machine Learning?,Machine Learning enables computers to learn patterns from data.,Machine Learning
+What is Deep Learning?,Deep Learning uses neural networks with multiple layers.,Deep Learning
+What is NLP?,Natural Language Processing helps computers understand human language.,NLP
+What is Pandas?,Pandas is a Python library used for data manipulation and analysis.,Python
+What is SQL?,SQL is used to store retrieve and manage relational database information.,SQL
+What is an LLM?,A Large Language Model is an AI model trained to understand and generate language.,GenAI
+What is Prompt Engineering?,Prompt Engineering is designing effective instructions for AI models.,GenAI
+What is Streamlit?,Streamlit is a Python framework for creating interactive web applications.,Python
